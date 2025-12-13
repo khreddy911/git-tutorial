@@ -50,7 +50,7 @@ class WebBrowser:
 p1 = WebPage("Google", "https://www.google.com")
 p2 = WebPage("YouTube", "https://www.youtube.com")
 p3 = WebPage("Wikipedia", "https://www.wikipedia.org")
-p4 = WebPage("GitHub", "https://www.github.com")
+p4 = WebPage(" hello GitHub", "https://www.github.com")
 p5 = WebPage("Reddit", "https://www.reddit.com")
 
 p1.next, p1.prev = p2, p5
