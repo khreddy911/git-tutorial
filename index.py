@@ -67,7 +67,7 @@ print("Pages in the browser:")
 browser.show_all_pages()
 
 while True:
-    cmd = input("\nEnter command (go <title> / next / prev / list / exit): ").strip().lower()
+    cmd = input("\nEnter  the command (go <title> / next / prev / list / exit): ").strip().lower()
 
     if cmd.startswith("go "):
         title = cmd[3:].strip()

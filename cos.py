@@ -48,7 +48,7 @@ class WebBrowser:
 
 
 p1 = WebPage("Google1", "https://www.google.com")
-p2 = WebPage("YouTube", "https://www.youtube.com")
+p2 = WebPage("11YouTube", "https://www.youtube.com")
 p3 = WebPage("Wikipedia1", "https://www.wikipedia.org")
 p4 = WebPage("GitHub", "https://www.github.com")
 p5 = WebPage("Reddit", "https://www.reddit.com")
